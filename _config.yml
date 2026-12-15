@@ -1,0 +1,33 @@
+title: ちんこまんこ理論
+description: 噛み合う快楽。その先に、何が生まれるか。
+lang: ja
+remote_theme: pages-themes/slate@v0.2.0
+plugins:
+  - jekyll-remote-theme
+  - jekyll-redirect-from
+  - jekyll-optional-front-matter
+  - jekyll-readme-index
+  - jekyll-relative-links
+
+readme_index:
+  enabled: true
+  remove_originals: false
+  with_frontmatter: false
+
+optional_front_matter:
+  enabled: true
+  remove_originals: false
+
+relative_links:
+  enabled: true
+  collections: true
+
+kramdown:
+  input: GFM
+
+defaults:
+  - scope:
+      path: ""
+      type: pages
+    values:
+      layout: default
